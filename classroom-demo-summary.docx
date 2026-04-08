@@ -1,0 +1,19 @@
+# 教室演示总结文档
+
+## 仓库信息
+- **仓库名称**: qasdyyy/ddddddd (repo ID: 1198425154)
+
+## 主要对话流程
+- 你咨询了如何创建 skill（能力模块），Copilot 分析后给出 Skill 平台与代码实现两种形式，并推荐了 Python 可扩展 skill 框架示例代码。
+- 你指定了 Skill 框架代码文件名和内容需求，希望包含代码展示、代码输入注意事项、运行环境说明，且输出 markdown 到仓库根目录。
+- Copilot 整理后生成 CODE_DEMO.md，内容包含代码输入建议、运行环境、Skill 核心代码、示例技能以及注册与用法。
+- 你确认仓库 owner（qasdyyy）和 repo 名称（ddddddd）后，Copilot 完成 markdown 文件提交至仓库根目录。
+- 你随后要求将整个交流过程摘要整理为 Word 文档，提交到仓库根目录。
+
+## 核心成果文件
+- **skill_base.py**
+- **CODE_DEMO.md**
+- **classroom-demo-summary.docx**（本总结文档）
+
+## 用途说明
+文档用于课堂展示、代码讲解与技术归档。
